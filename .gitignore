@@ -1,0 +1,35 @@
+# данные и результаты оставляем у себя
+*.csv
+*.tsv
+*.zip
+*.parquet
+*.jsonl
+*.pkl
+*.pickle
+*.cache
+*.bin
+*.log
+data/
+inputs/
+results/
+work/
+outputs/
+*.json
+*.safetensors
+*.npy
+*.npz
+weights/
+
+# окружение и настройки редактора
+.venv/
+venv/
+.env
+.env.*
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
